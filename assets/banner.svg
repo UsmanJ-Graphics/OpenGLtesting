@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="OpenGL Testing">
+<title>OpenGL Testing — Renderer experiments: textures, buffers, tests</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0a0e1a"/><stop offset="1" stop-color="#121a30"/>
+</linearGradient>
+<pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+<path d="M64 0H0V64" fill="none" stroke="#ffffff" stroke-opacity=".05"/>
+</pattern>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#46aaff" stop-opacity=".32"/><stop offset="1" stop-color="#46aaff" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1280" height="640" fill="url(#bg)"/>
+<rect width="1280" height="640" fill="url(#grid)"/>
+<circle cx="1170" cy="80" r="360" fill="url(#glow)"/>
+<circle cx="1170" cy="80" r="230" fill="none" stroke="#46aaff" stroke-opacity=".35" stroke-width="2"/>
+<line x1="946.1" y1="387.5" x2="799.3" y2="461.7" stroke="#46aaff" stroke-width="5"/>
+<line x1="946.1" y1="387.5" x2="946.1" y2="127.5" stroke="#46aaff" stroke-width="5"/>
+<line x1="946.1" y1="387.5" x2="1160.7" y2="438.3" stroke="#46aaff" stroke-width="5"/>
+<line x1="799.3" y1="461.7" x2="799.3" y2="201.7" stroke="#46aaff" stroke-width="5"/>
+<line x1="799.3" y1="461.7" x2="1013.9" y2="512.5" stroke="#46aaff" stroke-width="5"/>
+<line x1="946.1" y1="127.5" x2="799.3" y2="201.7" stroke="#46aaff" stroke-width="5"/>
+<line x1="946.1" y1="127.5" x2="1160.7" y2="178.3" stroke="#46aaff" stroke-width="5"/>
+<line x1="799.3" y1="201.7" x2="1013.9" y2="252.5" stroke="#46aaff" stroke-width="5"/>
+<line x1="1160.7" y1="438.3" x2="1013.9" y2="512.5" stroke="#46aaff" stroke-width="5"/>
+<line x1="1160.7" y1="438.3" x2="1160.7" y2="178.3" stroke="#46aaff" stroke-width="5"/>
+<line x1="1013.9" y1="512.5" x2="1013.9" y2="252.5" stroke="#46aaff" stroke-width="5"/>
+<line x1="1160.7" y1="178.3" x2="1013.9" y2="252.5" stroke="#46aaff" stroke-width="5"/>
+<circle cx="946.1" cy="387.5" r="7" fill="#ffffff"/>
+<circle cx="799.3" cy="461.7" r="7" fill="#ffffff"/>
+<circle cx="946.1" cy="127.5" r="7" fill="#ffffff"/>
+<circle cx="799.3" cy="201.7" r="7" fill="#ffffff"/>
+<circle cx="1160.7" cy="438.3" r="7" fill="#ffffff"/>
+<circle cx="1013.9" cy="512.5" r="7" fill="#ffffff"/>
+<circle cx="1160.7" cy="178.3" r="7" fill="#ffffff"/>
+<circle cx="1013.9" cy="252.5" r="7" fill="#ffffff"/>
+<rect x="70" y="84" width="260" height="44" rx="22" fill="#46aaff"/>
+<text x="200" y="107" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="1" fill="#0a0e1a" text-anchor="middle" dominant-baseline="central">USMANJ-GRAPHICS</text>
+<text x="70" y="248" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" fill="#ffffff">OpenGL Testing</text>
+<text x="70" y="330" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" fill="#c8d6eb">Renderer experiments: textures,</text>
+<text x="70" y="376" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" fill="#c8d6eb">buffers, tests</text>
+<line x1="70" y1="428" x2="300" y2="428" stroke="#46aaff" stroke-width="5"/>
+<text x="70" y="552" font-family="Consolas, 'Courier New', monospace" font-size="25" fill="#46aaff">C++ · OpenGL · GLFW</text>
+<text x="70" y="592" font-family="Consolas, 'Courier New', monospace" font-size="21" fill="#8c9bb4">github.com/UsmanJ-Graphics/OpenGLtesting</text>
+</svg>
